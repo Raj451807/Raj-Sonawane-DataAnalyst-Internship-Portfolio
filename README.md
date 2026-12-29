@@ -167,7 +167,8 @@ During this internship, I developed practical experience in:
 
 ---
 
-## 📁 Portfolio Resources
+
+## 📂 Portfolio Resources
 
 | Resource | Link |
 |---|---|
@@ -175,8 +176,9 @@ During this internship, I developed practical experience in:
 | Task 2 Repository | [Open](https://github.com/Raj451807/Task_2_EDA_Analysis) |
 | Task 3 Repository | [Open](https://github.com/Raj451807/ApexPlanet-Task-3-Deep-Dive-Analysis) |
 | Task 4 Repository | [Open](https://github.com/Raj451807/Taak_04_Data-Storytelling-Statistical-Validation) |
-| Final Presentation | [Add presentation file here](Presentation/Final_Internship_Presentation.pptx) |
-| Portfolio Walkthrough | [Add LinkedIn video link here](#) |
+| Final Presentation | [Open Presentation](4.%20Presentation/Final_Internship_Presentation.pptx) |
+| Portfolio Walkthrough | Add your LinkedIn video link after publishing |
+
 
 ---
 
@@ -198,8 +200,12 @@ I sincerely thank **ApexPlanet Software Pvt. Ltd.** for providing this learning 
 
 ---
 
-**Developed by:** Raj Bipin Sonawane  
-**GitHub:** https://github.com/Raj451807  
-**LinkedIn:** https://www.linkedin.com/in/raj-sonawane-1a577b34a/
+
+**Developed by:** Raj Bipin Sonawane
+
+**GitHub:** [Raj451807](https://github.com/Raj451807)
+
+**LinkedIn:** [Connect with me](https://www.linkedin.com/in/raj-sonawane-1a577b34a/)
+
 
 *Thank you for visiting my portfolio!*
